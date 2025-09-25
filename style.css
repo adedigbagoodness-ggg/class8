@@ -1,0 +1,102 @@
+*{
+    padding: 0PX;
+    margin: 0px;
+    box-sizing: border-box;
+}
+section{
+    background-color: rgb(0,0,56);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.left{
+    width: 30px;
+    display: flex;
+   margin-left: 250px;
+
+   top: 0px;
+}
+.right{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-right: 50px;
+    
+}
+.right ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+h6{
+    color: brown;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.p1{
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.bnnt{
+   align-items: center;
+  padding: 10px;
+  border-radius: 15px;
+  margin-left: 550px;
+  background-color: rgb(224,153,0);
+  color: white;
+  margin-bottom: 50px;
+}
+img{
+    width: 70%;
+    margin-left: 250px;
+}
+h2{
+    text-align: center;
+    margin-top: 60px;
+
+}
+.p2{
+    text-align: center;
+    margin-top: 50px;
+}
+.more{
+    margin-left: 600px;
+    margin-bottom: 300px;
+}
+.h2{
+    text-align: left;
+}
+.p3{
+    text-align: center;
+    margin-left: 50px;
+}
+.solution{
+    margin-right: 800px;
+
+}
+.tertiary{
+
+}
+
+.p4{
+    text-align: center;
+    justify-content: right;
+}
+.Edozzier{
+    width: 300px;
+    float: inline-start;
+    border-radius: 30px;
+    margin-top: 50px;
+}
+#tr{
+    
+}
